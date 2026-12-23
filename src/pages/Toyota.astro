@@ -3,23 +3,42 @@ import Perfil from "../componet/toyota/Perfil.astro"
 import Info from "../componet/toyota/Info.astro"
 import Button from "../componet/toyota/Button.astro"
 
-
 import "../Styles/globlaToyota.css"
 ---
-
 
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#EB0A1E">
     <title>Diego Holland Toyota</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-    <hero>
-        <Perfil />
+    <main>
+        <Perfil>
+            <Button />
+        </Perfil>
         <Info />
-        <Button />
-    </hero>
+    </main>
 </body>
 </html>
+
+<style>
+    main {
+        display: grid;
+        grid-template-areas: "photo" "intro" "info";
+    }
+
+    @media (min-width: 800px) and (min-aspect-ratio: 1/1) {
+        main {
+            grid-template-columns: 45% 55%;
+            grid-template-rows: 1fr auto;
+            grid-template-areas: "photo intro" "photo info";
+            min-height: 100svh;
+        }
+    }
+</style>

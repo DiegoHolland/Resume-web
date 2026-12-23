@@ -1,26 +1,75 @@
 ---
 ---
-
-<div class="contairner">
+<dl>
     <div>
-        <h3>Address: </h3>
-            <a href="http://maps.apple.com/?q=34.1283408,-80.9609429" target="_blank">
-                240 Killian Commons Parkway<br>Columbia, SC 29203
-            </a>    
+        <dt>Cell</dt>
+        <dd><a href="tel:+18397376488">+1 (839) 737-6488</a></dd>
     </div>
     <div>
-            <h3>Contact:</h3>
-            <a href="/contacto.vcf" download >
-                <ul>
-                    <li>Cell: +1 (839) 737-6488</li>
-                    <li>Email: dholland@mymidlandstoyota.com</li>
-                </ul>
+        <dt>Email</dt>
+        <dd><a href="mailto:dholland@mymidlandstoyota.com">dholland@mymidlandstoyota.com</a></dd>
+    </div>
+    <div>
+        <dt>Address</dt>
+        <dd>
+            <a href="https://maps.apple.com/?q=34.1283408,-80.9609429" target="_blank" rel="noopener">
+                240 Killian Commons Parkway<br />Columbia, SC 29203
             </a>
+        </dd>
     </div>
-</div>
+</dl>
+
 <style>
-    .comtainer{
-        width: 100%;
-        margin-bottom: 0.25rem;
+    dl {
+        grid-area: info;
+        padding: 0.75rem 1.5rem 2rem;
+    }
+
+    div {
+        padding: 0.875rem 0;
+    }
+
+    div + div {
+        border-top: 1px solid var(--line);
+    }
+
+    dt {
+        color: var(--muted);
+        font-size: 0.875rem;
+    }
+
+    dd {
+        margin-top: 0.125rem;
+        font-size: 1.0625rem;
+        font-weight: 500;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+    }
+
+    a {
+        display: block;
+        padding: 0.25rem 0;
+        text-underline-offset: 0.2em;
+        transition: color 0.2s ease-out;
+    }
+
+    a:hover {
+        color: var(--red-dark);
+        text-decoration: underline;
+    }
+
+    a:focus-visible {
+        outline: 3px solid var(--red);
+        outline-offset: 2px;
+    }
+
+    @media (min-width: 800px) and (min-aspect-ratio: 1/1) {
+        dl {
+            padding: 1.5rem clamp(2.5rem, 6vw, 6rem) 3rem;
+        }
+
+        dd {
+            font-size: 1.1875rem;
+        }
     }
 </style>

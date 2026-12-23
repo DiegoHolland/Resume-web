@@ -1,35 +1,49 @@
 ---
 ---
-<div>
-    <a href="tel:+18397376488" class="button">
-        Call me
-    </a>
-</div>
-<div>
-    <a href="/contacto.vcf" download class="buttonSecundary">
-        Save my contact
-    </a>
+<div class="actions">
+    <a href="tel:+18397376488" class="button">Call me</a>
+    <a href="/contacto.vcf" download class="button secondary">Save my contact</a>
 </div>
 
 <style>
-    div{
-        margin-top: .75rem;
-        display: flex;
-        align-items: center;
-        justify-content: center;
+    .actions {
+        display: grid;
+        gap: 0.75rem;
+        width: 100%;
+        max-width: 26rem;
+        margin-top: 1.5rem;
     }
-    .button{
-        background-color: #EB0A1E;
-        padding: 0.75rem 4rem;
-        border-radius: 1rem ;
-        color: #fff;
-        border: solid 1px #EB0A1E;
-    }
-    .buttonSecundary{
+
+    .button {
+        padding: 0.9375rem 1.25rem;
+        border: 2px solid #fff;
+        border-radius: 0.5rem;
         background-color: #fff;
-        color: #EB0A1E;
-        padding: 0.75rem 4rem;
-        border-radius: 1rem ;
-        border: solid 1px #EB0A1E;
+        color: var(--red-dark);
+        font-size: 1.0625rem;
+        font-weight: 700;
+        line-height: 1.2;
+        text-align: center;
+        transition: background-color 0.2s ease-out, color 0.2s ease-out;
+    }
+
+    .secondary {
+        background-color: transparent;
+        color: #fff;
+    }
+
+    .button:hover {
+        background-color: var(--ink);
+        border-color: var(--ink);
+        color: #fff;
+    }
+
+    .button:active {
+        background-color: #000;
+    }
+
+    .button:focus-visible {
+        outline: 3px solid var(--ink);
+        outline-offset: 3px;
     }
 </style>
